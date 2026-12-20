@@ -69,7 +69,8 @@
           "solution": "自作FK・IK工房でQuaternion Slerpによる回転補間とTwo Bone IKによる腕の補正を行い、.poseに差分を保存。",
           "result": "本編で再検証する仕組みを整備。"
         }
-      ]
+      ],
+      "repository": "https://github.com/StarRecite/GLOAMHOLD"
     },
     {
       "id": "comebook",
