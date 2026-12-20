@@ -29,7 +29,7 @@
       "subtitle": "個人制作 / 3Dダークファンタジーアクション / C++・DirectX11",
       "accent": "#a74940",
       "image": "assets/images/gloamhold.jpg",
-      "video": "",
+      "video": "https://youtu.be/r8YDiWlHy3o",
       "document": "",
       "download": "",
       "summary": "自作のDirectX11環境で制作した3Dアクション。3段攻撃・パリィ・回避・ロックオンを実装し、自然な操作感と攻撃の手応えを追求。",
