@@ -6,7 +6,7 @@
   "goal": "ユーザー体験を軸に、技術や仕様を幅広く提案できるプログラマー",
   "about": "趣味・特技：水泳、裁縫。好きなゲーム：Bloodborne。リボン作品の学内展示に向け、主人公の着ぐるみを型紙・構造設計から縫製まで自作。 ゲームにおける「操作した瞬間の気持ちよさ」を大切にし、入力、カメラ、アニメーション、SEまで考えて実装しています。",
   "growth": "技術の原理を理解し、調査から実装までの時間を短縮できるよう、技術を使いこなしたい。",
-  "photo": "",
+  "photo": "assets/images/profile.jpg",
   "background": "#faf9f5",
   "ink": "#252928",
   "skills": [
@@ -28,7 +28,7 @@
       "title": "GLOAMHOLD",
       "subtitle": "個人制作 / 3Dダークファンタジーアクション / C++・DirectX11",
       "accent": "#a74940",
-      "image": "",
+      "image": "assets/images/gloamhold.jpg",
       "video": "",
       "document": "",
       "download": "",
@@ -76,7 +76,7 @@
       "title": "Make a ComeBook!!",
       "subtitle": "チーム制作 / Unity / リーダー",
       "accent": "#397b68",
-      "image": "",
+      "image": "assets/images/comebook.jpg",
       "video": "",
       "document": "",
       "download": "",
@@ -110,7 +110,7 @@
       "title": "RibBond",
       "subtitle": "チーム制作 / C++20・DirectX11 / サブリーダー",
       "accent": "#9a6919",
-      "image": "",
+      "image": "assets/images/ribbon.jpg",
       "video": "",
       "document": "",
       "download": "",
@@ -137,13 +137,13 @@
     {
       "title": "リバーシバトル",
       "summary": "1年次・個人制作・2カ月。C++ / conioex_New。対人戦・CPU戦を備えたオセロゲーム。8方向の探索で石の裏返しを判定。",
-      "image": "",
+      "image": "assets/images/reversi.jpg",
       "link": ""
     },
     {
       "title": "SLOT GAME",
       "summary": "2年次・個人制作・3日間。C++20 / DirectX11。3つのリールを順に停止し絵柄を判定する2Dスロットゲーム。ReelとSlotGameに処理を分離。",
-      "image": "",
+      "image": "assets/images/slot.jpg",
       "link": ""
     }
   ],
@@ -154,5 +154,6 @@
     "J検プログラマ認定",
     "Excel表計算準1級",
     "水泳検定ジュニア1級"
-  ]
+  ],
+  "costumePhoto": "assets/images/costume.jpg"
 }
